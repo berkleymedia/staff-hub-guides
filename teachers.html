@@ -1337,7 +1337,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
 }
 .bgrid thead th.today { color: var(--accent); font-weight: 700; }
 .bgrid th.slot {
-  width: 78px;
+  width: 92px;
   text-align: left;
   font-weight: 600;
   font-size: 12px;
@@ -1346,9 +1346,9 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
 }
 .bgrid th.slot small { display: block; font-size: 10.5px; font-weight: 400; color: var(--text-3); }
 .cell {
-  height: 76px;
+  height: 62px;
   border-radius: 11px;
-  padding: 8px;
+  padding: 6px 8px;
   font-size: 11.5px;
   display: flex;
   flex-direction: column;
@@ -2272,7 +2272,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
               <section class="view-layer" id="view-today">
                 <div class="hello">
                   <div>
-                    <p class="day-lbl">Rāpare · Thursday 12 November · Term 4, Week 5</p>
+                    <p class="day-lbl">Rāpare · Thursday 18 February · Term 1, Week 3</p>
                     <h1 class="hello-h">Kia ora, Aroha.</h1>
                   </div>
                   <div class="wet-chip" id="wet-chip">
@@ -2295,12 +2295,12 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                       </span>
                     </div>
                     <div class="now-text">
-                      <h2 class="now-h">Block 2</h2>
-                      <p class="now-place">10:20 – 11:30 · Room 14 · Mahi Tahi</p>
+                      <h2 class="now-h">Block 1</h2>
+                      <p class="now-place">8:55 – 10:45 · Room 14 · Mahi Tahi</p>
                     </div>
                     <div class="now-next" id="now-next-box">
-                      <span class="eyebrow">Next · 11:30</span>
-                      <span class="next-what">Break Two <span style="color:var(--aqua-soft)">· Duty</span></span>
+                      <span class="eyebrow">Next · 10:45</span>
+                      <span class="next-what">Morning Break <span style="color:var(--aqua-soft)">· Duty</span></span>
                     </div>
                   </div>
 
@@ -2314,20 +2314,20 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                     </div>
                     <p class="wet-note" id="yd-wet-note">Wet day: set your room up for a wet break.</p>
                     <ol class="yd">
-                      <li class="past" data-yd="other" data-yd-label="Block 1 (8:45)"><span class="t">8:45</span><span class="what">Block 1</span><span></span></li>
-                      <li class="now" data-yd="other" data-yd-label="Block 2 (Now)"><span class="t">Now</span><span class="what">Block 2<span class="area">Room 14</span></span><span></span></li>
+                      <li class="now" data-yd="other" data-yd-label="Block 1 (Now)"><span class="t">Now</span><span class="what">Block 1<span class="area">Room 14</span></span><span></span></li>
                       <li id="yd-duty-row" data-yd="duty">
-                        <span class="t">11:30</span>
-                        <span class="what">Break Two<span class="area" id="yd-duty-area">General duty</span></span>
+                        <span class="t">10:45</span>
+                        <span class="what">Morning Break<span class="area" id="yd-duty-area">General duty</span></span>
                         <span class="tag" id="yd-duty-tag">Duty</span>
                       </li>
-                      <li data-yd="other" data-yd-label="Sit-down lunch duty (1:00)">
-                        <span class="t">1:00</span>
+                      <li data-yd="other" data-yd-label="Block 2 (11:10)"><span class="t">11:10</span><span class="what">Block 2<span class="area">Room 14</span></span><span></span></li>
+                      <li data-yd="other" data-yd-label="Sit-down lunch duty (12:55)">
+                        <span class="t">12:55</span>
                         <span class="what">Sit-down lunch<span class="area">With your class</span></span>
                         <span class="tag">Duty</span>
                       </li>
-                      <li data-yd="other" data-yd-label="PAC rehearsal (1:50)">
-                        <span class="t">1:50</span>
+                      <li data-yd="other" data-yd-label="PAC rehearsal (1:45)">
+                        <span class="t">1:45</span>
                         <span class="what">Room 14 rehearsal<span class="area">Performing Arts Centre</span></span>
                         <span class="chip ok">Booked</span>
                       </li>
@@ -2348,8 +2348,8 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                         <span class="aw-n">Anna<small>All day <span class="aw-detail" id="aw-anna-detail">Covered by Mike</span></small></span>
                         <span class="aw-c"><i class="cov-dot"></i>Mike</span>
                       </li>
-                      <li data-away-name="Ben" data-away-info="Covered by Grace until Fri 13">
-                        <span class="aw-n">Ben<small>Until Fri 13</small></span>
+                      <li data-away-name="Ben" data-away-info="Covered by Grace until Fri 19">
+                        <span class="aw-n">Ben<small>Until Fri 19</small></span>
                         <span class="aw-c"><i class="cov-dot"></i>Grace</span>
                       </li>
                       <li data-away-name="Cara" data-away-info="Class adopted out for Blocks 1–2">
@@ -2387,18 +2387,18 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                       <li id="tn-row-1" data-tn="0">
                         <div class="tn-row">
                           <span class="tn-cat">All staff</span>
-                          <span class="tn-h">Reports: first swap this week</span>
+                          <span class="tn-h">Meet the Teacher notices due Friday</span>
                           <svg class="tn-chev" id="tn-chev-1" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
                         </div>
                         <div class="tn-body" id="tn-body-1">
-                          Swap reports with your team for student voice and comments.
+                          Check your team draft in Drive so slips go home Monday.
                           <span class="tn-from">From SLT</span>
                         </div>
                       </li>
                       <li id="tn-row-2" data-tn="1">
                         <div class="tn-row">
                           <span class="tn-cat">IT</span>
-                          <span class="tn-h">Chromebook trolleys back by 3:15</span>
+                          <span class="tn-h">Chromebook trolleys back by 3:00</span>
                           <svg class="tn-chev" id="tn-chev-2" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
                         </div>
                         <div class="tn-body" id="tn-body-2">
@@ -2430,28 +2430,28 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                       <span class="lnk" id="wk-memo-lnk">Weekly memo ↗</span>
                     </div>
                     <div class="memo-peek" id="memo-peek">
-                      <div><strong>Term 4, Week 5 Weekly Memo</strong> — Assembly 9:00 Fri, Reports swap Mon, Music Showcase Thu</div>
+                      <div><strong>Term 1, Week 3 Weekly Memo</strong> — Assembly 9:00 Fri, Meet the Teacher Thu, Sports Exchange Fri</div>
                       <span>In real Staff Hub: opens Google Doc ↗</span>
                     </div>
                     <ol class="wk">
                       <li class="wk-day is-past">
-                        <div class="wk-dh"><span class="wk-dow">MON</span><span class="wk-num">9</span></div>
-                        <ul class="wk-ev"><li>First swap of reports</li></ul>
+                        <div class="wk-dh"><span class="wk-dow">MON</span><span class="wk-num">15</span></div>
+                        <ul class="wk-ev"><li>Team hui · 3:15pm</li></ul>
                       </li>
                       <li class="wk-day is-past">
-                        <div class="wk-dh"><span class="wk-dow">TUE</span><span class="wk-num">10</span></div>
+                        <div class="wk-dh"><span class="wk-dow">TUE</span><span class="wk-num">16</span></div>
                         <ul class="wk-ev"><li>Staff Meeting · 3:30pm</li></ul>
                       </li>
                       <li class="wk-day is-past">
-                        <div class="wk-dh"><span class="wk-dow">WED</span><span class="wk-num">11</span></div>
+                        <div class="wk-dh"><span class="wk-dow">WED</span><span class="wk-num">17</span></div>
                         <ul class="wk-ev"><li>Kapa Haka B1</li><li>Team Leaders Meeting</li></ul>
                       </li>
                       <li class="wk-day is-today">
-                        <div class="wk-dh"><span class="wk-dow">THU</span><span class="wk-num">12</span></div>
-                        <ul class="wk-ev"><li>Music Showcase Rehearsal</li><li>School Photos (Catch-up)</li></ul>
+                        <div class="wk-dh"><span class="wk-dow">THU</span><span class="wk-num">18</span></div>
+                        <ul class="wk-ev"><li>Meet the Teacher Evening</li><li>School Photos (Catch-up)</li></ul>
                       </li>
                       <li class="wk-day">
-                        <div class="wk-dh"><span class="wk-dow">FRI</span><span class="wk-num">13</span></div>
+                        <div class="wk-dh"><span class="wk-dow">FRI</span><span class="wk-num">19</span></div>
                         <ul class="wk-ev"><li>Whole School Assembly · 9:00</li><li>Sports Exchange</li></ul>
                       </li>
                     </ol>
@@ -2484,59 +2484,67 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                   <div class="w bk-grid-card" id="bk-grid-card">
                     <div class="bk-top">
                       <h2>Performing Arts Centre</h2>
-                      <span class="bk-range-pill">‹ &nbsp; 9 – 15 Nov &nbsp; ›</span>
+                      <span class="bk-range-pill">‹ &nbsp; 15 – 21 Feb &nbsp; ›</span>
                     </div>
                     <table class="bgrid" id="bk-grid">
                       <thead>
                         <tr>
-                          <th style="width:78px"></th>
-                          <th data-col="Mon 9">Mon 9</th>
-                          <th data-col="Tue 10">Tue 10</th>
-                          <th data-col="Wed 11">Wed 11</th>
-                          <th class="today" data-col="Thu 12">Thu 12</th>
-                          <th data-col="Fri 13">Fri 13</th>
+                          <th style="width:92px"></th>
+                          <th data-col="Mon 15">Mon 15</th>
+                          <th data-col="Tue 16">Tue 16</th>
+                          <th data-col="Wed 17">Wed 17</th>
+                          <th class="today" data-col="Thu 18">Thu 18</th>
+                          <th data-col="Fri 19">Fri 19</th>
                         </tr>
                       </thead>
                       <tbody>
                         <tr>
-                          <th class="slot" data-room="Block 1" data-room-t="8:45" data-veh="Early" data-veh-t="8:30–10:30">Block 1<small>8:45</small></th>
-                          <td><div class="cell free" data-day="Mon 9" data-block="Block 1" data-time="8:45–10:05" data-veh-block="Early" data-veh-time="8:30–10:30">+</div></td>
-                          <td><div class="cell free" data-day="Tue 10" data-block="Block 1" data-time="8:45–10:05" data-veh-block="Early" data-veh-time="8:30–10:30">+</div></td>
+                          <th class="slot" data-room="Block 1" data-room-t="8:55" data-veh="Early" data-veh-t="8:30–10:30">Block 1<small>8:55</small></th>
+                          <td><div class="cell free" data-day="Mon 15" data-block="Block 1" data-time="8:55–10:45" data-veh-block="Early" data-veh-time="8:30–10:30">+</div></td>
+                          <td><div class="cell free" data-day="Tue 16" data-block="Block 1" data-time="8:55–10:45" data-veh-block="Early" data-veh-time="8:30–10:30">+</div></td>
                           <td><div class="cell booked"><span class="ct">Kapa haka</span><span class="cs">Sam</span></div></td>
-                          <td><div class="cell free" data-day="Thu 12" data-block="Block 1" data-time="8:45–10:05" data-veh-block="Early" data-veh-time="8:30–10:30">+</div></td>
+                          <td><div class="cell free" data-day="Thu 18" data-block="Block 1" data-time="8:55–10:45" data-veh-block="Early" data-veh-time="8:30–10:30">+</div></td>
                           <td><div class="cell booked"><span class="ct">Assembly</span><span class="cs">SLT</span></div></td>
                         </tr>
                         <tr>
-                          <th class="slot" data-room="Block 2" data-room-t="10:20" data-veh="Mid-morn" data-veh-t="10:30–12:30">Block 2<small>10:20</small></th>
-                          <td><div class="cell free" data-day="Mon 9" data-block="Block 2" data-time="10:20–11:30" data-veh-block="Mid-morn" data-veh-time="10:30–12:30">+</div></td>
-                          <td><div class="cell booked"><span class="ct">Drama class</span><span class="cs">Liam</span></div></td>
-                          <td><div class="cell free" data-day="Wed 11" data-block="Block 2" data-time="10:20–11:30" data-veh-block="Mid-morn" data-veh-time="10:30–12:30">+</div></td>
-                          <td><div class="cell booked"><span class="ct">Kapa haka</span><span class="cs">Sam</span></div></td>
-                          <td><div class="cell free" data-day="Fri 13" data-block="Block 2" data-time="10:20–11:30" data-veh-block="Mid-morn" data-veh-time="10:30–12:30">+</div></td>
+                          <th class="slot" data-room="Morning Break" data-room-t="10:45" data-veh="Mid-morn" data-veh-t="10:30–12:00">Morning Break<small>10:45</small></th>
+                          <td><div class="cell free" data-day="Mon 15" data-block="Morning Break" data-time="10:45–11:10" data-veh-block="Mid-morn" data-veh-time="10:30–12:00">+</div></td>
+                          <td><div class="cell booked"><span class="ct">Drama warm-up</span><span class="cs">Liam</span></div></td>
+                          <td><div class="cell free" data-day="Wed 17" data-block="Morning Break" data-time="10:45–11:10" data-veh-block="Mid-morn" data-veh-time="10:30–12:00">+</div></td>
+                          <td><div class="cell free" data-day="Thu 18" data-block="Morning Break" data-time="10:45–11:10" data-veh-block="Mid-morn" data-veh-time="10:30–12:00">+</div></td>
+                          <td><div class="cell free" data-day="Fri 19" data-block="Morning Break" data-time="10:45–11:10" data-veh-block="Mid-morn" data-veh-time="10:30–12:00">+</div></td>
                         </tr>
                         <tr>
-                          <th class="slot" data-room="Block 3" data-room-t="11:45" data-veh="Midday" data-veh-t="12:30–2:30">Block 3<small>11:45</small></th>
+                          <th class="slot" data-room="Block 2" data-room-t="11:10" data-veh="Midday" data-veh-t="12:00–1:30">Block 2<small>11:10</small></th>
                           <td><div class="cell booked"><span class="ct">Media filming</span><span class="cs">Tessa</span></div></td>
-                          <td><div class="cell free" data-day="Tue 10" data-block="Block 3" data-time="11:45–1:00" data-veh-block="Midday" data-veh-time="12:30–2:30">+</div></td>
-                          <td><div class="cell free" data-day="Wed 11" data-block="Block 3" data-time="11:45–1:00" data-veh-block="Midday" data-veh-time="12:30–2:30">+</div></td>
-                          <td><div class="cell free" id="bk-target-cell" data-day="Thu 12" data-block="Block 3" data-time="11:45–1:00" data-veh-block="Midday" data-veh-time="12:30–2:30">+</div></td>
-                          <td><div class="cell free" data-day="Fri 13" data-block="Block 3" data-time="11:45–1:00" data-veh-block="Midday" data-veh-time="12:30–2:30">+</div></td>
+                          <td><div class="cell free" data-day="Tue 16" data-block="Block 2" data-time="11:10–12:55" data-veh-block="Midday" data-veh-time="12:00–1:30">+</div></td>
+                          <td><div class="cell free" data-day="Wed 17" data-block="Block 2" data-time="11:10–12:55" data-veh-block="Midday" data-veh-time="12:00–1:30">+</div></td>
+                          <td><div class="cell free" id="bk-target-cell" data-day="Thu 18" data-block="Block 2" data-time="11:10–12:55" data-veh-block="Midday" data-veh-time="12:00–1:30">+</div></td>
+                          <td><div class="cell free" data-day="Fri 19" data-block="Block 2" data-time="11:10–12:55" data-veh-block="Midday" data-veh-time="12:00–1:30">+</div></td>
                         </tr>
                         <tr>
-                          <th class="slot" data-room="Block 4" data-room-t="1:50" data-veh="Afternoon" data-veh-t="2:30–3:30">Block 4<small>1:50</small></th>
-                          <td><div class="cell free" data-day="Mon 9" data-block="Block 4" data-time="1:50–3:00" data-veh-block="Afternoon" data-veh-time="2:30–3:30">+</div></td>
-                          <td><div class="cell free" data-day="Tue 10" data-block="Block 4" data-time="1:50–3:00" data-veh-block="Afternoon" data-veh-time="2:30–3:30">+</div></td>
+                          <th class="slot" data-room="Lunch Break" data-room-t="1:05" data-veh="Early PM" data-veh-t="1:30–2:30">Lunch Break<small>1:05</small></th>
+                          <td><div class="cell free" data-day="Mon 15" data-block="Lunch Break" data-time="1:05–1:45" data-veh-block="Early PM" data-veh-time="1:30–2:30">+</div></td>
+                          <td><div class="cell free" data-day="Tue 16" data-block="Lunch Break" data-time="1:05–1:45" data-veh-block="Early PM" data-veh-time="1:30–2:30">+</div></td>
+                          <td><div class="cell free" data-day="Wed 17" data-block="Lunch Break" data-time="1:05–1:45" data-veh-block="Early PM" data-veh-time="1:30–2:30">+</div></td>
+                          <td><div class="cell booked"><span class="ct">Kapa haka</span><span class="cs">Sam</span></div></td>
+                          <td><div class="cell free" data-day="Fri 19" data-block="Lunch Break" data-time="1:05–1:45" data-veh-block="Early PM" data-veh-time="1:30–2:30">+</div></td>
+                        </tr>
+                        <tr>
+                          <th class="slot" data-room="Block 3" data-room-t="1:45" data-veh="Afternoon" data-veh-t="2:30–3:30">Block 3<small>1:45</small></th>
+                          <td><div class="cell free" data-day="Mon 15" data-block="Block 3" data-time="1:45–3:00" data-veh-block="Afternoon" data-veh-time="2:30–3:30">+</div></td>
+                          <td><div class="cell free" data-day="Tue 16" data-block="Block 3" data-time="1:45–3:00" data-veh-block="Afternoon" data-veh-time="2:30–3:30">+</div></td>
                           <td><div class="cell booked"><span class="ct">Choir</span><span class="cs">Maya</span></div></td>
                           <td><div class="cell approved-mine"><span class="ct">Room 14 rehearsal</span><span class="cs">You · Approved</span></div></td>
-                          <td><div class="cell free" data-day="Fri 13" data-block="Block 4" data-time="1:50–3:00" data-veh-block="Afternoon" data-veh-time="2:30–3:30">+</div></td>
+                          <td><div class="cell free" data-day="Fri 19" data-block="Block 3" data-time="1:45–3:00" data-veh-block="Afternoon" data-veh-time="2:30–3:30">+</div></td>
                         </tr>
                         <tr>
-                          <th class="slot" data-room="After school" data-room-t="3:15" data-veh="Late" data-veh-t="3:30–4:30">After school<small>3:15</small></th>
-                          <td><div class="cell free" data-day="Mon 9" data-block="After school" data-time="3:15–4:00" data-veh-block="Late" data-veh-time="3:30–4:30">+</div></td>
-                          <td><div class="cell free" data-day="Tue 10" data-block="After school" data-time="3:15–4:00" data-veh-block="Late" data-veh-time="3:30–4:30">+</div></td>
-                          <td><div class="cell free" data-day="Wed 11" data-block="After school" data-time="3:15–4:00" data-veh-block="Late" data-veh-time="3:30–4:30">+</div></td>
+                          <th class="slot" data-room="After school" data-room-t="3:00" data-veh="Late" data-veh-t="3:30–4:30">After school<small>3:00</small></th>
+                          <td><div class="cell free" data-day="Mon 15" data-block="After school" data-time="3:00–4:00" data-veh-block="Late" data-veh-time="3:30–4:30">+</div></td>
+                          <td><div class="cell free" data-day="Tue 16" data-block="After school" data-time="3:00–4:00" data-veh-block="Late" data-veh-time="3:30–4:30">+</div></td>
+                          <td><div class="cell free" data-day="Wed 17" data-block="After school" data-time="3:00–4:00" data-veh-block="Late" data-veh-time="3:30–4:30">+</div></td>
                           <td><div class="cell booked"><span class="ct">Showcase run</span><span class="cs">Tessa</span></div></td>
-                          <td><div class="cell free" data-day="Fri 13" data-block="After school" data-time="3:15–4:00" data-veh-block="Late" data-veh-time="3:30–4:30">+</div></td>
+                          <td><div class="cell free" data-day="Fri 19" data-block="After school" data-time="3:00–4:00" data-veh-block="Late" data-veh-time="3:30–4:30">+</div></td>
                         </tr>
                       </tbody>
                     </table>
@@ -2556,7 +2564,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                       <div class="bk-form-wrap" id="bk-form-wrap">
                         <div class="bk-when-pill">
                           <small id="bk-when-space">Performing Arts Centre</small>
-                          <span id="bk-when-slot">Thu 12 Nov · Block 3 (11:45–1:00)</span>
+                          <span id="bk-when-slot">Thu 18 Feb · Block 2 (11:10–12:55)</span>
                         </div>
                         <span class="dark-fl">What’s it for?</span>
                         <div class="dark-field trailer-only" id="bk-purpose-field"></div>
@@ -2571,9 +2579,9 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                         <div class="bk-rep-row" id="bk-rep-row">
                           <span class="bk-chk" id="bk-chk"></span>
                           <span>Repeat every week</span>
-                          <span class="bk-rep-until" id="bk-rep-until" style="opacity:0.62">Until 10 Dec</span>
+                          <span class="bk-rep-until" id="bk-rep-until" style="opacity:0.62">Until 18 Mar</span>
                         </div>
-                        <div class="rep-confirm" id="bk-rep-confirm">✓ 5 weekly sessions · Until 10 Dec</div>
+                        <div class="rep-confirm" id="bk-rep-confirm">✓ 5 weekly sessions · Until 18 Mar</div>
                         <div class="sb-dark-err sandbox-only" id="bk-err"></div>
                         <div class="sb-bk-acts">
                           <button type="button" class="btn-w" id="bk-submit-btn" style="border:0;cursor:pointer;flex:1">Request it</button>
@@ -2589,7 +2597,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                       <div class="mine-item" id="mine-new-row" style="display:none">
                         <div>
                           <div class="mine-t" id="mine-new-title">Room 14 showcase practice</div>
-                          <div class="mine-s" id="mine-new-sub">PAC · Thu 12 Nov, Block 3 · Weekly</div>
+                          <div class="mine-s" id="mine-new-sub">PAC · Thu 18 Feb, Block 2 · Weekly</div>
                         </div>
                         <span class="chip wait" id="mine-new-chip">Waiting</span>
                       </div>
@@ -2600,14 +2608,14 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                       <div class="mine-item">
                         <div>
                           <div class="mine-t">Room 14 rehearsal</div>
-                          <div class="mine-s">PAC · Thu 12 Nov, Block 4</div>
+                          <div class="mine-s">PAC · Thu 18 Feb, Block 3</div>
                         </div>
                         <span class="chip ok">Approved</span>
                       </div>
                       <div class="mine-item">
                         <div>
                           <div class="mine-t">Library trip</div>
-                          <div class="mine-s">Van QKF156 · Fri 13 Nov, 10:00–1:00</div>
+                          <div class="mine-s">Van QKF156 · Fri 19 Feb, 10:00–1:00</div>
                         </div>
                         <span class="chip ok">Approved</span>
                       </div>
@@ -2675,19 +2683,19 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                   <span class="ring-label"><span class="ring-n" style="font-size:21px">43</span></span>
                 </div>
                 <div>
-                  <div style="font-size:18px;font-weight:700">Block 2</div>
-                  <div style="font-size:14px;color:var(--on-dark-2)">Next · 11:30 Break Two</div>
+                  <div style="font-size:18px;font-weight:700">Block 1</div>
+                  <div style="font-size:14px;color:var(--on-dark-2)">Next · 10:45 Morning Break</div>
                 </div>
               </div>
               <div class="phone-card">
                 <div class="card-h" style="margin-bottom:8px;font-size:14px">Your day</div>
                 <div style="background:var(--wet-soft);color:var(--wet-fg);font-size:13.5px;font-weight:600;padding:8px 11px;border-radius:10px;margin-bottom:8px">Wet day: set your room up for a wet break.</div>
                 <div style="display:flex;justify-content:space-between;font-size:14.5px;padding:7px 0;border-bottom:1px solid var(--line)">
-                  <span><strong>11:30</strong> Break Two</span>
+                  <span><strong>10:45</strong> Morning Break</span>
                   <span class="tag wet">Wet duty</span>
                 </div>
                 <div style="display:flex;justify-content:space-between;font-size:14.5px;padding:7px 0">
-                  <span><strong>1:50</strong> PAC rehearsal</span>
+                  <span><strong>1:45</strong> PAC rehearsal</span>
                   <span class="chip ok">Booked</span>
                 </div>
               </div>
@@ -2706,21 +2714,21 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)">
                   <div>
                     <div id="ph-bk-title" style="font-size:15px;font-weight:700;color:var(--ink)">Room 14 showcase practice</div>
-                    <div id="ph-bk-sub" style="font-size:13px;color:var(--text-3)">PAC · Thu 12 Nov, Block 3 · Weekly</div>
+                    <div id="ph-bk-sub" style="font-size:13px;color:var(--text-3)">PAC · Thu 18 Feb, Block 2 · Weekly</div>
                   </div>
                   <span class="chip ok">✓ Approved</span>
                 </div>
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)">
                   <div>
                     <div style="font-size:15px;font-weight:600;color:var(--ink)">Room 14 rehearsal</div>
-                    <div style="font-size:13px;color:var(--text-3)">PAC · Thu 12 Nov, Block 4</div>
+                    <div style="font-size:13px;color:var(--text-3)">PAC · Thu 18 Feb, Block 3</div>
                   </div>
                   <span class="chip ok">Approved</span>
                 </div>
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0">
                   <div>
                     <div style="font-size:15px;font-weight:600;color:var(--ink)">Library trip</div>
-                    <div style="font-size:13px;color:var(--text-3)">Van QKF156 · Fri 13 Nov</div>
+                    <div style="font-size:13px;color:var(--text-3)">Van QKF156 · Fri 19 Feb</div>
                   </div>
                   <span class="chip ok">Approved</span>
                 </div>
@@ -2828,7 +2836,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
   </div>
 
   <div class="footer-note">
-    <span class="training-chrome">Safe practice copy · Fictional sample data · Built to match Staff Hub v57</span>
+    <span class="training-chrome">Safe practice copy · Fictional sample data · Built to match Staff Hub v59 · 2027 3-block timetable</span>
     <span class="trailer-chrome">Space: Play/Pause · Left/Right: Seek 3s · 1–6: Chapter</span>
     <span>Teacher Training &amp; 78s Preview</span>
   </div>
@@ -2889,7 +2897,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
 
   const GUIDE_STEPS = [
     { id: 'welcome',           at: 2.8,   resumeTo: 14.6, isIntro: true },
-    { id: 'find-duty',         at: 15.2,  resumeTo: 16.4, mission: 0, mStep: '1 of 3', target: '#yd-duty-row',    tag: 'Mission 1 · Morning check',   text: 'Find your 11:30 Break Two duty',     sub: 'The countdown bar at the top tracks your next bell and duty.',                  actionHint: 'Click 11:30 Break Two',      sound: 'click', toast: '✓ Top countdown tracks your next bell & duty automatically', toastTarget: '#yd-duty-row' },
+    { id: 'find-duty',         at: 15.2,  resumeTo: 16.4, mission: 0, mStep: '1 of 3', target: '#yd-duty-row',    tag: 'Mission 1 · Morning check',   text: 'Find your 10:45 Morning Break duty', sub: 'The countdown bar at the top tracks your next bell and duty.',                  actionHint: 'Click 10:45 Morning Break',  sound: 'click', toast: '✓ Top countdown tracks your next bell & duty automatically', toastTarget: '#yd-duty-row' },
     { id: 'find-cover',        at: 19.0,  resumeTo: 20.8, mission: 0, mStep: '2 of 3', target: '#aw-row-anna',    tag: 'Mission 1 · Morning check',   text: 'Check who’s covering Anna today',    sub: 'Cover names like “Mike” show at a glance — click Anna’s row to check.',   actionHint: 'Click Anna’s row',           sound: 'click', toast: '✓ Cover shows at a glance & updates each morning', toastTarget: '#aw-row-anna' },
     { id: 'open-memo',         at: 23.4,  resumeTo: 23.6, mission: 0, mStep: '3 of 3', target: '#wk-memo-lnk',    tag: 'Mission 1 · Morning check',   text: 'Open this week’s Weekly memo',       sub: 'Weekly highlights live here with a 1-click link to the full doc.',        actionHint: 'Click Weekly memo ↗',        sound: 'click', toast: '✓ In real Staff Hub this opens the Weekly memo Google Doc', toastTarget: '#memo-peek' },
     { id: 'expand-notice',     at: 26.15, resumeTo: 27.6, mission: 1, mStep: '1 of 3', isAnyNotice: true,          tag: 'Mission 2 · Notices',         text: 'Open any notice to read details',    sub: 'Teacher notices stay compact until tapped.',                               actionHint: 'Click any notice row (try the top one)', sound: 'click', toast: '✓ Notices stay clean until expanded', toastTarget: '#tn-row-1' },
@@ -2897,7 +2905,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     { id: 'publish-notice',    at: 32.0,  resumeTo: 38.2, mission: 1, mStep: '3 of 3', isForm: 'notice',          tag: 'Mission 2 · Notices',         text: 'Write and post your practice notice',sub: 'In real Staff Hub this shows on Today & TV — nothing leaves practice.',  actionHint: '',                           sound: 'ok',    toast: '✓ Practised! Shows on Today & TV in real Staff Hub', toastTarget: '#tn-new-item' },
     { id: 'open-bookings',     at: 42.1,  resumeTo: 42.6, mission: 2, mStep: '1 of 5', target: '#nav-bookings',   tag: 'Mission 3 · Bookings',        text: 'Switch to Bookings',                 sub: 'Book shared school spaces, vans, or the Berkley Bus.',                     actionHint: 'Click Bookings in top bar',  sound: 'click' },
     { id: 'pick-space',        at: 43.6,  resumeTo: 45.9, mission: 2, mStep: '2 of 5', isPickSpace: true,          tag: 'Mission 3 · Bookings',        text: 'Choose a space or vehicle',          sub: 'Rooms book by block; vans and the bus switch to time slots.',              actionHint: 'Click a space or vehicle (try Rec Centre)', sound: 'click', toast: '✓ Grid updated — rooms by block, vans by time', toastTarget: '#bk-grid-card' },
-    { id: 'pick-slot',         at: 46.25, resumeTo: 47.05,mission: 2, mStep: '3 of 5', isPickSlot: true,           tag: 'Mission 3 · Bookings',        text: 'Pick any open + slot',               sub: 'Dashed + slots are free — tap one to open the booking form.',              actionHint: 'Click any open + slot (try Thu Block 3)', sound: 'click' },
+    { id: 'pick-slot',         at: 46.25, resumeTo: 47.05,mission: 2, mStep: '3 of 5', isPickSlot: true,           tag: 'Mission 3 · Bookings',        text: 'Pick any open + slot',               sub: 'Dashed + slots are free — tap one to open the booking form.',              actionHint: 'Click any open + slot (try Thu Block 2)', sound: 'click' },
     { id: 'submit-booking',    at: 48.0,  resumeTo: 52.3, mission: 2, mStep: '4 of 5', isForm: 'booking',         tag: 'Mission 3 · Bookings',        text: 'Request a repeating booking',        sub: 'Notes stay private between you and SLT.',                                  actionHint: '',                           sound: 'ok',    toast: '✓ Held in amber while SLT reviews', toastTarget: '#mine-new-row' },
     { id: 'simulate-slt',      at: 55.2,  resumeTo: 57.55,mission: 2, mStep: '5 of 5', isSimulateSlt: true,        tag: 'Mission 3 · SLT approval',    text: 'See what happens when SLT approves', sub: 'Try out SLT approval here (practice only — nothing goes live).',          actionHint: 'Click Pretend SLT approved ✓', sound: 'ok', toast: '✉ Approval email sent · Added to Google Calendar', toastTarget: '#mine-new-row' },
     { id: 'wet-day-info',      at: 60.6,  resumeTo: 66.85,mission: 3, mStep: '1 of 2', isShowOnly: true,           tag: 'Mission 4 · Wet day',         text: 'Wet day updates automatically', sub: 'When SLT turns Wet day on, your room reminder and Wet duty appear here — you don’t need to tap anything.', sound: 'click' },
@@ -3185,7 +3193,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     // Focus Booking grid + New booking glass panel (Step 1)
     { t: 46.2, x: -210, y: 48,   s: 1.15 },
     { t: 52.5, x: -210, y: 48,   s: 1.15 },
-    // Zoom in tightly onto Thu 12 column + Your bookings for Step 2 & Step 3 holds
+    // Zoom in tightly onto Thu 18 column + Your bookings for Step 2 & Step 3 holds
     { t: 53.5, x: -245, y: 10,   s: 1.24 },
     { t: 61.7, x: -245, y: 10,   s: 1.24 },
     // Scene 5: Wet day full Today view
@@ -3208,11 +3216,11 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     { clickAt: 30.95, x: 1427, y: 539 },
     { from: 35.4, to: 36.3, x0: 1080, y0: 660, x1: 797,  y1: 818 },
     { clickAt: 36.35, x: 797,  y: 818 },
-    // Scene 4: click Bookings nav, click Thu Block 3 free cell, click Request it
+    // Scene 4: click Bookings nav, click Thu Block 2 free cell, click Request it
     { from: 41.6, to: 42.3, x0: 960,  y0: 460, x1: 569,  y1: 216 },
     { clickAt: 42.35, x: 569,  y: 216 },
-    { from: 45.4, to: 46.6, x0: 569,  y0: 216, x1: 923,  y1: 696 },
-    { clickAt: 46.65, x: 923,  y: 696 },
+    { from: 45.4, to: 46.6, x0: 569,  y0: 216, x1: 928,  y1: 655 },
+    { clickAt: 46.65, x: 928,  y: 655 },
     { from: 51.1, to: 52.0, x0: 1300, y0: 630, x1: 1381, y1: 702 },
     { clickAt: 52.05, x: 1381, y: 702 }
   ];
@@ -3534,7 +3542,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     $('bk-mine-card').classList.toggle('spot-target', bkSpotActive);
     document.querySelectorAll('#bk-grid .cell').forEach(c => c.classList.remove('spot-chosen'));
     document.querySelectorAll('#bk-grid thead th').forEach(th => {
-      const day = activeCell.dataset.day || 'Thu 12';
+      const day = activeCell.dataset.day || 'Thu 18';
       th.classList.toggle('spot-chosen-col', th.dataset.col === day);
     });
     activeCell.classList.add('spot-chosen');
@@ -3672,7 +3680,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     $('phone-tab-bookings').classList.toggle('guide-target', !!isPhoneStep);
     const shortSpPhone = userBooking.space === 'Performing Arts Centre' ? 'PAC' : userBooking.space;
     $('ph-bk-title').textContent = (guidedMode && userBooking.submitted && userBooking.purpose) ? userBooking.purpose : 'Room 14 showcase practice';
-    $('ph-bk-sub').textContent = shortSpPhone + ' · ' + userBooking.day + ' Nov, ' + userBooking.block + (userBooking.repeat ? ' · Weekly' : '');
+    $('ph-bk-sub').textContent = shortSpPhone + ' · ' + userBooking.day + ' Feb, ' + userBooking.block + (userBooking.repeat ? ' · Weekly' : '');
 
     // ---- 8. OUTRO LAYER (72.3 .. 78.0s) ----
     const instantOutro = !isStill && guidedMode && activeGuideStep && activeGuideStep.isOutro;
@@ -3957,7 +3965,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
   let phoneTab = 'today';
   let renderedCustomCell = null;
   let userNotice = { headline: 'Year 8 camp forms due Friday', cat: 'Events', body: 'Please drop signed forms into the office tray by 3:00 pm.', submitted: false };
-  let userBooking = { space: 'Performing Arts Centre', day: 'Thu 12', block: 'Block 3', time: '11:45–1:00', purpose: 'Room 14 showcase practice', notes: 'Need stage blocks out please.', repeat: false, repeatTouched: false, cell: null, submitted: false, sltApproved: false };
+  let userBooking = { space: 'Performing Arts Centre', day: 'Thu 18', block: 'Block 2', time: '11:10–12:55', purpose: 'Room 14 showcase practice', notes: 'Need stage blocks out please.', repeat: false, repeatTouched: false, cell: null, submitted: false, sltApproved: false };
 
   function renderHandArrows(specs, key, stageRectFn) {
     const svg = $('guide-arrows');
@@ -4181,9 +4189,9 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     wrap.textContent = '';
     const spShort = userBooking.space === 'Performing Arts Centre' ? 'PAC' : userBooking.space;
     const noticeVal = '“' + userNotice.headline + '” (' + userNotice.cat + ') → Today & Staffroom TV';
-    const bookingVal = '“' + userBooking.purpose + '” · ' + spShort + ' · ' + userBooking.day + ' Nov, ' + userBooking.block + (userBooking.repeat ? ' · Weekly' : '') + ' → Approved';
+    const bookingVal = '“' + userBooking.purpose + '” · ' + spShort + ' · ' + userBooking.day + ' Feb, ' + userBooking.block + (userBooking.repeat ? ' · Weekly' : '') + ' → Approved';
     const rows = [
-      ['1. Morning check', 'Checked 11:30 Break Two duty, Anna’s cover (Mike) & Weekly memo'],
+      ['1. Morning check', 'Checked 10:45 Morning Break duty, Anna’s cover (Mike) & Weekly memo'],
       ['2. Notice posted', noticeVal],
       ['3. Booking approved', bookingVal],
       ['4. Wet day & mobile', 'Saw auto wet-duty switch & checked mobile Bookings']
@@ -4253,7 +4261,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     phoneTab = 'today';
     finishedSteps.clear();
     userNotice = { headline: 'Year 8 camp forms due Friday', cat: 'Events', body: 'Please drop signed forms into the office tray by 3:00 pm.', submitted: false };
-    userBooking = { space: 'Performing Arts Centre', day: 'Thu 12', block: 'Block 3', time: '11:45–1:00', purpose: 'Room 14 showcase practice', notes: 'Need stage blocks out please.', repeat: false, repeatTouched: false, cell: null, submitted: false, sltApproved: false };
+    userBooking = { space: 'Performing Arts Centre', day: 'Thu 18', block: 'Block 2', time: '11:10–12:55', purpose: 'Room 14 showcase practice', notes: 'Need stage blocks out please.', repeat: false, repeatTouched: false, cell: null, submitted: false, sltApproved: false };
     if (renderedCustomCell) {
       renderedCustomCell.className = 'cell free';
       renderedCustomCell.textContent = '+';
@@ -4273,10 +4281,10 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     $('tn-new-text').textContent = 'Please drop signed forms into the office tray by 3:00 pm.';
     $('bk-grid-card').querySelector('h2').textContent = 'Performing Arts Centre';
     $('bk-when-space').textContent = 'Performing Arts Centre';
-    $('bk-when-slot').textContent = 'Thu 12 Nov · Block 3 (11:45–1:00)';
+    $('bk-when-slot').textContent = 'Thu 18 Feb · Block 2 (11:10–12:55)';
     $('bk-spaces-card').querySelectorAll('.bk-sp').forEach((el, i) => el.classList.toggle('active', i === 0));
     $('mine-new-title').textContent = 'Room 14 showcase practice';
-    $('mine-new-sub').textContent = 'PAC · Thu 12 Nov, Block 3 · Weekly';
+    $('mine-new-sub').textContent = 'PAC · Thu 18 Feb, Block 2 · Weekly';
   }
 
   const quizOverlay = $('quiz-overlay');
@@ -4338,7 +4346,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     if (step.isForm === 'booking') {
       $('bk-err').textContent = '';
       $('bk-when-space').textContent = userBooking.space;
-      $('bk-when-slot').textContent = userBooking.day + ' Nov · ' + userBooking.block + ' (' + userBooking.time + ')';
+      $('bk-when-slot').textContent = userBooking.day + ' Feb · ' + userBooking.block + ' (' + userBooking.time + ')';
     }
     activeGuideStep = step;
     completedSteps.add(step.id);
@@ -4413,7 +4421,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     const shortSpace = userBooking.space === 'Performing Arts Centre' ? 'PAC' : userBooking.space;
     const isVeh = /^(Van |Berkley Bus)/.test(userBooking.space || '');
     $('mine-new-title').textContent = purp;
-    $('mine-new-sub').textContent = shortSpace + ' · ' + userBooking.day + ' Nov, ' + userBooking.block.replace('Block ', 'Block ') + (isVeh ? ' (' + userBooking.time + ')' : '') + (userBooking.repeat ? ' · Weekly' : '');
+    $('mine-new-sub').textContent = shortSpace + ' · ' + userBooking.day + ' Feb, ' + userBooking.block.replace('Block ', 'Block ') + (isVeh ? ' (' + userBooking.time + ')' : '') + (userBooking.repeat ? ' · Weekly' : '');
     advanceFromGuideStep(true);
   }
 
@@ -4515,7 +4523,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
     if (!guidedMode || !activeGuideStep) return;
     const id = activeGuideStep.id;
 
-    // 1. Mission 1: Find 11:30 Break Two duty in Your day
+    // 1. Mission 1: Find 10:45 Morning Break duty in Your day
     if (id === 'find-duty') {
       if (e.target.closest('#yd-duty-row')) {
         dutySynced = true;
@@ -4526,7 +4534,7 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
       const otherYd = e.target.closest('#card-yd li[data-yd="other"]');
       if (otherYd) {
         playTone('click');
-        showToast('That’s ' + (otherYd.dataset.ydLabel || 'another item') + ' — now click 11:30 Break Two', true, 2200, otherYd);
+        showToast('That’s ' + (otherYd.dataset.ydLabel || 'another item') + ' — now click 10:45 Morning Break', true, 2200, otherYd);
         return;
       }
     }
@@ -4599,9 +4607,9 @@ body.sandbox-booking #bk-form-wrap .sandbox-only { display: block; }
       const fc = e.target.closest('#bk-grid .cell.free');
       if (fc) {
         userBooking.cell = fc;
-        userBooking.day = fc.dataset.day || 'Thu 12';
-        userBooking.block = fc.dataset.block || 'Block 3';
-        userBooking.time = fc.dataset.time || '11:45–1:00';
+        userBooking.day = fc.dataset.day || 'Thu 18';
+        userBooking.block = fc.dataset.block || 'Block 2';
+        userBooking.time = fc.dataset.time || '11:10–12:55';
         e.stopPropagation();
         advanceFromGuideStep(true);
         return;

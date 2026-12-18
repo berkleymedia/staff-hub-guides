@@ -1231,10 +1231,10 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
 .bgrid { width: 100%; border-collapse: separate; border-spacing: 5px; table-layout: fixed; }
 .bgrid thead th { font-size: 11.5px; font-weight: 600; color: var(--text-3); text-align: left; padding: 0 4px 3px; }
 .bgrid thead th.today { color: var(--accent); font-weight: 700; }
-.bgrid th.slot { width: 78px; text-align: left; font-weight: 600; font-size: 12px; color: var(--ink); padding-right: 4px; }
+.bgrid th.slot { width: 92px; text-align: left; font-weight: 600; font-size: 12px; color: var(--ink); padding-right: 4px; }
 .bgrid th.slot small { display: block; font-size: 10.5px; font-weight: 400; color: var(--text-3); }
 .cell {
-  height: 60px; border-radius: 11px; padding: 7px 8px; font-size: 11.5px;
+  height: 50px; border-radius: 11px; padding: 5px 7px; font-size: 11px;
   display: flex; flex-direction: column; justify-content: space-between; transition: opacity 0.25s ease;
 }
 .cell.free {
@@ -1796,7 +1796,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
               <section class="view-layer" id="view-today">
                 <div class="hello">
                   <div>
-                    <p class="day-lbl">Rāpare · Thursday 12 November · Term 4, Week 5</p>
+                    <p class="day-lbl">Rāpare · Thursday 18 February · Term 1, Week 3</p>
                     <h1 class="hello-h">Kia ora, Hemi.</h1>
                   </div>
                   <div class="hello-side" id="hello-side">
@@ -1820,12 +1820,12 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                       </span>
                     </div>
                     <div class="now-text">
-                      <h2 class="now-h" id="now-h">Block 2</h2>
-                      <p class="now-place" id="now-place">10:20 – 11:30 · SLT</p>
+                      <h2 class="now-h" id="now-h">Block 1</h2>
+                      <p class="now-place" id="now-place">8:55 – 10:45 · SLT</p>
                     </div>
                     <div class="now-next">
-                      <span class="eyebrow">Next · 11:30</span>
-                      <span class="next-what">Break Two</span>
+                      <span class="eyebrow">Next · 10:45</span>
+                      <span class="next-what">Morning Break</span>
                     </div>
                   </div>
 
@@ -1839,13 +1839,13 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                     </div>
                     <p class="wet-note" id="yd-wet-note">Wet day: break duties cover classrooms.</p>
                     <ol class="yd">
-                      <li class="past"><span class="t">8:45</span><span class="what">Block 1</span><span></span></li>
-                      <li class="now"><span class="t">Now</span><span class="what">Block 2</span><span></span></li>
+                      <li class="now"><span class="t">Now</span><span class="what">Block 1</span><span></span></li>
                       <li>
-                        <span class="t">11:30</span>
-                        <span class="what">Break Two<span class="area" id="yd-duty-area">General duty</span></span>
+                        <span class="t">10:45</span>
+                        <span class="what">Morning Break<span class="area" id="yd-duty-area">General duty</span></span>
                         <span class="tag" id="yd-duty-tag">Duty</span>
                       </li>
+                      <li><span class="t">11:10</span><span class="what">Block 2</span><span></span></li>
                       <li>
                         <span class="t">Fri 9:00</span>
                         <span class="what">Assembly prep<span class="area">Performing Arts Centre</span></span>
@@ -1873,7 +1873,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                         </button>
                       </li>
                       <li data-aw-name="Ben">
-                        <span class="aw-n">Ben<small>Until Fri 13</small></span>
+                        <span class="aw-n">Ben<small>Until Fri 19</small></span>
                         <span class="aw-c"><i class="cov-dot"></i>Grace</span>
                         <button type="button" class="aw-pen" data-aw-nudge="Ben" aria-label="Edit Ben">
                           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
@@ -1917,11 +1917,11 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                       <li id="tn-item-slt" style="cursor:pointer">
                         <div class="tn-row">
                           <span class="tn-cat">Events</span>
-                          <span class="tn-h">Wed 11: Sausage sizzle orders close 9am</span>
+                          <span class="tn-h">Wed 17: Sausage sizzle orders close 9am</span>
                           <svg class="tn-chev" id="tn-chev-slt" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
                         </div>
                         <div class="tn-body" id="tn-body-slt">
-                          Please send class envelopes to the office before morning tea.
+                          Please send class envelopes to the office before Morning Break.
                           <div class="tn-meta">
                             <span>From Aroha</span>
                             <button type="button" class="tn-remove" id="tn-remove-slt">Remove</button>
@@ -1935,17 +1935,17 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                           </div>
                         </div>
                       </li>
-                      <li data-tn-nudge="Reports notice">
+                      <li data-tn-nudge="Meet the Teacher notice">
                         <div class="tn-row">
                           <span class="tn-cat">All staff</span>
-                          <span class="tn-h">Reports: first swap this week</span>
+                          <span class="tn-h">Meet the Teacher notices due Friday</span>
                           <svg class="tn-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
                         </div>
                       </li>
                       <li data-tn-nudge="IT notice">
                         <div class="tn-row">
                           <span class="tn-cat">IT</span>
-                          <span class="tn-h">Chromebook trolleys back by 3:15</span>
+                          <span class="tn-h">Chromebook trolleys back by 3:00</span>
                           <svg class="tn-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
                         </div>
                       </li>
@@ -1962,11 +1962,11 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                       <span class="lnk">Weekly memo ↗</span>
                     </div>
                     <ol class="wk">
-                      <li class="wk-day is-past"><div class="wk-dh"><span class="wk-dow">MON</span><span class="wk-num">9</span></div><ul class="wk-ev"><li>First swap of reports</li></ul></li>
-                      <li class="wk-day is-past"><div class="wk-dh"><span class="wk-dow">TUE</span><span class="wk-num">10</span></div><ul class="wk-ev"><li>Staff Meeting · 3:30pm</li></ul></li>
-                      <li class="wk-day is-past"><div class="wk-dh"><span class="wk-dow">WED</span><span class="wk-num">11</span></div><ul class="wk-ev"><li>Kapa Haka B1</li><li>Team Leaders Meeting</li></ul></li>
-                      <li class="wk-day is-today"><div class="wk-dh"><span class="wk-dow">THU</span><span class="wk-num">12</span></div><ul class="wk-ev"><li>Music Showcase Rehearsal</li><li>School Photos (Catch-up)</li></ul></li>
-                      <li class="wk-day"><div class="wk-dh"><span class="wk-dow">FRI</span><span class="wk-num">13</span></div><ul class="wk-ev"><li>Whole School Assembly · 9:00</li><li>Sports Exchange</li></ul></li>
+                      <li class="wk-day is-past"><div class="wk-dh"><span class="wk-dow">MON</span><span class="wk-num">15</span></div><ul class="wk-ev"><li>Team hui · 3:15pm</li></ul></li>
+                      <li class="wk-day is-past"><div class="wk-dh"><span class="wk-dow">TUE</span><span class="wk-num">16</span></div><ul class="wk-ev"><li>Staff Meeting · 3:30pm</li></ul></li>
+                      <li class="wk-day is-past"><div class="wk-dh"><span class="wk-dow">WED</span><span class="wk-num">17</span></div><ul class="wk-ev"><li>Kapa Haka B1</li><li>Team Leaders Meeting</li></ul></li>
+                      <li class="wk-day is-today"><div class="wk-dh"><span class="wk-dow">THU</span><span class="wk-num">18</span></div><ul class="wk-ev"><li>Meet the Teacher Evening</li><li>School Photos (Catch-up)</li></ul></li>
+                      <li class="wk-day"><div class="wk-dh"><span class="wk-dow">FRI</span><span class="wk-num">19</span></div><ul class="wk-ev"><li>Whole School Assembly · 9:00</li><li>Sports Exchange</li></ul></li>
                     </ol>
                   </div>
                 </div>
@@ -1995,18 +1995,18 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                   <div class="w bk-grid-card" id="bk-grid-card">
                     <div class="bk-top">
                       <h2>Performing Arts Centre</h2>
-                      <span class="bk-range-pill">‹ &nbsp; 9 – 15 Nov &nbsp; ›</span>
+                      <span class="bk-range-pill">‹ &nbsp; 15 – 21 Feb &nbsp; ›</span>
                     </div>
                     <table class="bgrid" id="bk-grid">
                       <thead>
                         <tr>
-                          <th style="width:78px"></th>
-                          <th>Mon 9</th><th>Tue 10</th><th>Wed 11</th><th class="today">Thu 12</th><th>Fri 13</th>
+                          <th style="width:92px"></th>
+                          <th>Mon 15</th><th>Tue 16</th><th>Wed 17</th><th class="today">Thu 18</th><th>Fri 19</th>
                         </tr>
                       </thead>
                       <tbody>
                         <tr>
-                          <th class="slot">Block 1<small>8:45</small></th>
+                          <th class="slot">Block 1<small>8:55</small></th>
                           <td><div class="cell free">+</div></td>
                           <td><div class="cell free">+</div></td>
                           <td><div class="cell booked"><span class="ct">Kapa haka</span><span class="cs">Sam</span></div></td>
@@ -2014,15 +2014,15 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                           <td><div class="cell booked"><span class="ct">Assembly</span><span class="cs">SLT</span></div></td>
                         </tr>
                         <tr>
-                          <th class="slot">Block 2<small>10:20</small></th>
+                          <th class="slot">Morning Break<small>10:45</small></th>
                           <td><div class="cell free">+</div></td>
-                          <td><div class="cell booked"><span class="ct">Drama class</span><span class="cs">Liam</span></div></td>
+                          <td><div class="cell booked"><span class="ct">Drama warm-up</span><span class="cs">Liam</span></div></td>
                           <td><div class="cell free">+</div></td>
-                          <td><div class="cell booked"><span class="ct">Kapa haka</span><span class="cs">Sam</span></div></td>
+                          <td><div class="cell free">+</div></td>
                           <td><div class="cell free">+</div></td>
                         </tr>
                         <tr>
-                          <th class="slot">Block 3<small>11:45</small></th>
+                          <th class="slot">Block 2<small>11:10</small></th>
                           <td><div class="cell booked"><span class="ct">Media filming</span><span class="cs">Tessa</span></div></td>
                           <td><div class="cell free">+</div></td>
                           <td><div class="cell free">+</div></td>
@@ -2030,7 +2030,15 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                           <td><div class="cell free">+</div></td>
                         </tr>
                         <tr>
-                          <th class="slot">Block 4<small>1:50</small></th>
+                          <th class="slot">Lunch Break<small>1:05</small></th>
+                          <td><div class="cell free">+</div></td>
+                          <td><div class="cell free">+</div></td>
+                          <td><div class="cell free">+</div></td>
+                          <td><div class="cell booked"><span class="ct">Kapa haka</span><span class="cs">Sam</span></div></td>
+                          <td><div class="cell free">+</div></td>
+                        </tr>
+                        <tr>
+                          <th class="slot">Block 3<small>1:45</small></th>
                           <td><div class="cell free">+</div></td>
                           <td><div class="cell free">+</div></td>
                           <td><div class="cell booked"><span class="ct">Choir</span><span class="cs">Maya</span></div></td>
@@ -2038,7 +2046,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                           <td><div class="cell free">+</div></td>
                         </tr>
                         <tr>
-                          <th class="slot">After school<small>3:15</small></th>
+                          <th class="slot">After school<small>3:00</small></th>
                           <td><div class="cell free">+</div></td>
                           <td><div class="cell free">+</div></td>
                           <td><div class="cell free">+</div></td>
@@ -2050,7 +2058,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
 
                     <div class="bk-detail" id="bk-detail-card">
                       <div class="bk-detail-top">
-                        <h3>Room 14 rehearsal · Thu 12 Nov, Block 4</h3>
+                        <h3>Room 14 rehearsal · Thu 18 Feb, Block 3</h3>
                         <span class="chip ok">Approved</span>
                       </div>
                       <div class="bk-detail-meta">
@@ -2082,7 +2090,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
 
                       <div class="ap-item" id="ap-item-1">
                         <div class="ap-title">Room 14 showcase practice</div>
-                        <div class="ap-meta">PAC · Thu 12 Nov, Block 3 · Weekly (5 dates) · Aroha</div>
+                        <div class="ap-meta">PAC · Thu 18 Feb, Block 2 · Weekly (5 dates) · Aroha</div>
                         <div class="ap-note" id="ap-note-1">
                           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
                           Need stage blocks out please.
@@ -2095,7 +2103,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
 
                       <div class="ap-item" id="ap-item-2">
                         <div class="ap-title">Year 8 camp</div>
-                        <div class="ap-meta">Van QKF156 · Fri 13 Nov, 8:30–3:00 · Sam</div>
+                        <div class="ap-meta">Van QKF156 · Fri 19 Feb, 8:30–3:00 · Sam</div>
                         <div class="ap-acts" id="ap2-acts">
                           <button type="button" class="btn-ap-ok" id="ap-btn-approve-2">Approve</button>
                           <button type="button" class="btn-ap-no" id="ap-btn-decline">Decline</button>
@@ -2121,14 +2129,14 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                       <div class="mine-item">
                         <div>
                           <div class="mine-t">Assembly prep</div>
-                          <div class="mine-s">PAC · Fri 13 Nov, 9:00</div>
+                          <div class="mine-s">PAC · Fri 19 Feb, 9:00</div>
                         </div>
                         <span class="chip ok">Approved</span>
                       </div>
                       <div class="mine-item">
                         <div>
                           <div class="mine-t">Principals’ hui</div>
-                          <div class="mine-s">Van QHK551 · Fri 13 Nov, 9:00–12:00</div>
+                          <div class="mine-s">Van QHK551 · Fri 19 Feb, 9:00–12:00</div>
                         </div>
                         <span class="chip ok">Approved</span>
                       </div>
@@ -2208,15 +2216,15 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                   <span class="ring-label"><span class="ring-n" style="font-size:21px">43</span></span>
                 </div>
                 <div>
-                  <div style="font-size:18px;font-weight:700">Block 2</div>
-                  <div style="font-size:14px;color:var(--on-dark-2)">Next · 11:30 Break Two</div>
+                  <div style="font-size:18px;font-weight:700">Block 1</div>
+                  <div style="font-size:14px;color:var(--on-dark-2)">Next · 10:45 Morning Break</div>
                 </div>
               </div>
               <div class="phone-card">
                 <div class="card-h" style="margin-bottom:8px;font-size:14px">Your day</div>
                 <div style="background:var(--wet-soft);color:var(--wet-fg);font-size:13.5px;font-weight:600;padding:8px 11px;border-radius:10px;margin-bottom:8px">Wet day: break duties cover classrooms.</div>
                 <div style="display:flex;justify-content:space-between;font-size:14.5px;padding:7px 0">
-                  <span><strong>11:30</strong> Break Two</span>
+                  <span><strong>10:45</strong> Morning Break</span>
                   <span class="tag wet">Wet duty</span>
                 </div>
               </div>
@@ -2255,7 +2263,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 0">
                   <div>
                     <div style="font-size:15px;font-weight:600;color:var(--ink)">Principals’ hui</div>
-                    <div style="font-size:13px;color:var(--text-3)">Van QHK551 · Fri 13 Nov</div>
+                    <div style="font-size:13px;color:var(--text-3)">Van QHK551 · Fri 19 Feb</div>
                   </div>
                   <span class="chip ok">Approved</span>
                 </div>
@@ -2361,7 +2369,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
   </div>
 
   <div class="footer-note">
-    <span class="training-chrome">Safe practice copy · Fictional sample data · Built to match Staff Hub v57</span>
+    <span class="training-chrome">Safe practice copy · Fictional sample data · Built to match Staff Hub v59 · 2027 3-block timetable</span>
     <span class="trailer-chrome">Space: Play/Pause · Left/Right: Seek 3s · 1–6: Chapter</span>
     <span>SLT &amp; Admin Training &amp; 78s Preview</span>
   </div>
@@ -2412,7 +2420,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
       q: 'You approved Aroha\u2019s 5-week PAC booking with one tap. What happened automatically?',
       options: [
         { label: 'All 5 dates were approved, Aroha was emailed, and Calendar updated', correct: true, feedback: 'Exactly — one tap handles all 5 dates, notifies Aroha, and adds every session to Google Calendar.' },
-        { label: 'Only Thursday 12 was approved — you still click the other 4 dates', feedback: 'Good news — repeating bookings approve together as one series with a single click.' },
+        { label: 'Only Thursday 18 was approved — you still click the other 4 dates', feedback: 'Good news — repeating bookings approve together as one series with a single click.' },
         { label: 'You still need to copy the dates onto Google Calendar manually', feedback: 'No manual work — approved bookings appear straight on the space\u2019s Google Calendar.' }
       ]
     }
@@ -2429,10 +2437,10 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
     { id: 'approve-series',         at: 28.3, resumeTo: 34.4, mission: 1, mStep: '2 of 4', target: '#ap-btn-approve',  tag: 'Mission 2 · Weekly series',    text: 'Approve Aroha\u2019s 5-week request', sub: 'Private notes stay visible to SLT & office; one click approves, emails Aroha, and updates Calendar.', actionHint: 'Click Approve', sound: 'ok', toast: '✓ 5 dates approved · Aroha emailed & added to Calendar', toastTarget: '#bk-target-cell' },
     { id: 'start-decline',          at: 37.2, resumeTo: 40.8, mission: 1, mStep: '3 of 4', target: '#ap-btn-decline',  tag: 'Mission 2 · Safe decline',     text: 'Decline Sam\u2019s van request',       sub: 'All spaces share this queue; Decline always asks to confirm first.',        actionHint: 'Click Decline on Year 8 camp', sound: 'click' },
     { id: 'confirm-decline',        at: 41.2, resumeTo: 45.4, mission: 1, mStep: '4 of 4', isForm: 'decline',          tag: 'Mission 2 · Safe decline',     text: 'Optionally explain why, then confirm', sub: 'Sam sees your optional note in their email and the van stays free.',       actionHint: '',                         sound: 'ok',    toast: '✓ Declined · Van stayed free & Sam emailed', toastTarget: '#bk-ap-card' },
-    { id: 'open-approved-slot',     at: 48.2, resumeTo: 49.6, mission: 2, mStep: '1 of 5', target: '#bk-b4-cell',      tag: 'Mission 3 · Cancel (SLT)',     text: 'Open an upcoming approved slot',      sub: 'SLT only — tap any approved slot on the grid to manage or cancel it.',     actionHint: 'Click Block 4 rehearsal',  sound: 'click' },
+    { id: 'open-approved-slot',     at: 48.2, resumeTo: 49.6, mission: 2, mStep: '1 of 5', target: '#bk-b4-cell',      tag: 'Mission 3 · Cancel (SLT)',     text: 'Open an upcoming approved slot',      sub: 'SLT only — tap any approved slot on the grid to manage or cancel it.',     actionHint: 'Click Block 3 rehearsal',  sound: 'click' },
     { id: 'start-cancel-booking',   at: 50.4, resumeTo: 51.4, mission: 2, mStep: '2 of 5', target: '#bk-detail-cancel',tag: 'Mission 3 · Cancel (SLT)',     text: 'Start cancelling this booking',       sub: 'Check the details first — Cancel asks you to confirm before anything changes.', actionHint: 'Click Cancel booking',  sound: 'click' },
     { id: 'confirm-cancel-booking', at: 51.8, resumeTo: 55.2, mission: 2, mStep: '3 of 5', isForm: 'cancel',           tag: 'Mission 3 · Cancel (SLT)',     text: 'Add an optional reason & cancel',     sub: 'Releases this slot, removes it from Google Calendar, and emails Aroha.',   actionHint: '',                         sound: 'ok',    toast: '✓ Cancelled · Removed from Calendar & Aroha emailed', toastTarget: '#bk-b4-cell' },
-    { id: 'expand-notice-slt',      at: 57.2, resumeTo: 59.0, mission: 2, mStep: '4 of 5', target: '#tn-item-slt',     tag: 'Mission 3 · SLT & Office',     text: 'Open the outdated Wed 11 notice',     sub: 'SLT & office can tidy expired Teacher notices once checked.',              actionHint: 'Click Wed 11 notice',      sound: 'click' },
+    { id: 'expand-notice-slt',      at: 57.2, resumeTo: 59.0, mission: 2, mStep: '4 of 5', target: '#tn-item-slt',     tag: 'Mission 3 · SLT & Office',     text: 'Open the outdated Wed 17 notice',     sub: 'SLT & office can tidy expired Teacher notices once checked.',              actionHint: 'Click Wed 17 notice',      sound: 'click' },
     { id: 'remove-notice-slt',      at: 59.6, resumeTo: 64.2, mission: 2, mStep: '5 of 5', isRemoveNotice: true,       tag: 'Mission 3 · SLT & Office',     text: 'Remove and confirm removal',          sub: 'Today updates immediately; the staffroom TV catches up within 5 min.',        actionHint: '',                         sound: 'ok',    toast: '✓ Notice removed · TV catches up within 5 min', toastTarget: '#card-notices' },
     { id: 'phone-tab-slt',          at: 66.6, resumeTo: 67.6, mission: 3, mStep: '1 of 1', isPhoneTab: true,           tag: 'Mission 4 · Mobile SLT',       text: 'Check Waiting for approval on phone', sub: 'On phones, requests waiting for SLT jump straight to the top of Bookings.', actionHint: 'Tap Bookings tab on phone', sound: 'ok',   toast: '✓ Waiting for approval sits on top on phones!', toastTarget: '#phone-frame' },
     { id: 'outro',                  at: 73.7, isOutro: true }
@@ -2705,12 +2713,12 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
     { clickAt: 40.70, x: 1492, y: 459 },
     { from: 44.3, to: 45.15, x0: 1390, y0: 540, x1: 1355, y1: 576 },
     { clickAt: 45.20, x: 1355, y: 576 },
-    { from: 48.6, to: 49.45, x0: 1240, y0: 640, x1: 960,  y1: 684 },
-    { clickAt: 49.50, x: 960,  y: 684 },
-    { from: 50.5, to: 51.25, x0: 1120, y0: 760, x1: 1228, y1: 772 },
-    { clickAt: 51.30, x: 1228, y: 772 },
-    { from: 54.1, to: 54.95, x0: 1120, y0: 840, x1: 960,  y1: 866 },
-    { clickAt: 55.00, x: 960,  y: 866 },
+    { from: 48.6, to: 49.45, x0: 1240, y0: 640, x1: 975,  y1: 670 },
+    { clickAt: 49.50, x: 975,  y: 670 },
+    { from: 50.5, to: 51.25, x0: 975,  y0: 670, x1: 1122, y1: 837 },
+    { clickAt: 51.30, x: 1122, y: 837 },
+    { from: 54.1, to: 54.95, x0: 1122, y0: 837, x1: 425,  y1: 972 },
+    { clickAt: 55.00, x: 425,  y: 972 },
     { from: 58.1, to: 58.85, x0: 1320, y0: 590, x1: 1420, y1: 580 },
     { clickAt: 58.90, x: 1420, y: 580 },
     { from: 59.8, to: 60.55, x0: 1440, y0: 660, x1: 1580, y1: 670 },
@@ -3662,11 +3670,11 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
     const wrap = $('outro-summary');
     wrap.textContent = '';
     const decTxt = userDecline.reason ? ('Declined Sam\u2019s van (\u201C' + userDecline.reason + '\u201D)') : 'Declined Sam\u2019s van';
-    const canTxt = userCancel.reason ? ('Cancelled Block 4 (\u201C' + userCancel.reason + '\u201D)') : 'Cancelled Block 4 slot';
+    const canTxt = userCancel.reason ? ('Cancelled Block 3 (\u201C' + userCancel.reason + '\u201D)') : 'Cancelled Block 3 slot';
     const rows = [
       ['1. Wet day & Away', 'Wet day on (SLT), Dan\u2019s cover \u201C' + userAway.cover + '\u201D & added ' + userAwayAdd.name + ' (\u201C' + userAwayAdd.cover + '\u201D)'],
       ['2. Approvals (SLT)', 'Approved Aroha\u2019s 5-week PAC series & ' + decTxt],
-      ['3. Cancel & notices', canTxt + ' (SLT) & removed Wed 11 notice (SLT & office)'],
+      ['3. Cancel & notices', canTxt + ' (SLT) & removed Wed 17 notice (SLT & office)'],
       ['4. Mobile & roles', 'Office: Away edits/adds, notes & notices · SLT: All + Wet day, approvals & cancel']
     ];
     for (var i = 0; i < rows.length; i++) {
@@ -4047,7 +4055,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
       var otherCell = e.target.closest('#bk-grid .cell');
       if (otherCell) {
         playTone('click');
-        showToast('Click Aroha\u2019s Thu 12 Block 4 slot', true, 2000, otherCell);
+        showToast('Click Aroha\u2019s Thu 18 Block 3 slot', true, 2000, otherCell);
         return;
       }
     }
@@ -4073,7 +4081,7 @@ body.sandbox-cancel #dt-confirm-box .sandbox-only { display: block; }
       var otherTn = e.target.closest('[data-tn-nudge]');
       if (otherTn) {
         playTone('click');
-        showToast('Click the top notice (Wed 11 sausage sizzle) to inspect & remove', true, 2200, otherTn);
+        showToast('Click the top notice (Wed 17 sausage sizzle) to inspect & remove', true, 2200, otherTn);
         return;
       }
     }
